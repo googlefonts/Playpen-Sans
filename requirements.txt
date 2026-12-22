@@ -52,7 +52,7 @@ glyphsLib==6.10.1
 glyphspkg==0.1.9
 h11==0.14.0
 hyperglot==0.4.5
-idna==3.4
+idna==3.15
 importlib_resources==6.1.2
 Jinja2==3.1.2
 kurbopy==0.10.40
