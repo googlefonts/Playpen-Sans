@@ -100,7 +100,7 @@ rich==13.7.0
 rstr==3.2.2
 ruamel.yaml==0.18.6
 selenium==4.27.1
-setuptools==75.3.0
+setuptools==84.1.0
 sh==2.0.6
 shaperglot==1.0.0a1
 six==1.16.0
